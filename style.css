@@ -1,0 +1,33 @@
+:root{--creme:#FAF7F0;--sauge:#9AD3B0;--sauge-fonce:#2F6B4A;--texte:#3A3A34;--doux:#6B6B62;--carte:#FFFFFF;--ligne:#E6E1D6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--texte);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6;font-size:17px}
+a{color:var(--sauge-fonce)}
+.banniere{background:var(--sauge);padding:8px 20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.marque{display:block;line-height:0}.marque img{height:64px;width:auto;display:block}
+nav a{margin-left:16px;text-decoration:none;color:var(--texte);font-weight:500}
+main{max-width:860px;margin:0 auto;padding:28px 20px 40px}
+h1{font-size:1.8rem;line-height:1.25;margin:.4em 0}
+h2{font-size:1.3rem;margin-top:1.6em}
+h3{font-size:1.05rem;margin:.3em 0}
+.intro{font-size:1.08rem;color:var(--doux)}
+.hero{text-align:center;padding:20px 0}
+.bouton{display:inline-block;background:var(--sauge-fonce);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;margin:6px 4px;font-weight:600}
+.bouton.clair{background:var(--carte);color:var(--sauge-fonce);border:1.5px solid var(--sauge-fonce)}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.carte{display:block;background:var(--carte);border:1px solid var(--ligne);border-radius:18px;padding:16px;text-decoration:none;color:var(--texte)}
+.carte p{color:var(--doux);font-size:.95rem;margin:.3em 0 0}
+.carte.ouverte:hover{border-color:var(--sauge-fonce)}
+.carte.payante{opacity:.8}
+.pastille{display:inline-block;font-size:.75rem;font-weight:600;background:var(--sauge);border-radius:999px;padding:2px 10px}
+.payante .pastille{background:var(--ligne)}
+.encart{background:var(--carte);border-radius:18px;padding:6px 20px 16px;margin-top:28px;border:1px solid var(--ligne)}
+.tolerance{background:#E6F4EB;border-left:4px solid var(--sauge-fonce);padding:10px 14px;border-radius:8px;font-size:.95rem}
+.cat{color:var(--sauge-fonce);font-weight:600;font-size:.9rem;margin:0}
+.meta{color:var(--doux);font-size:.95rem}
+.recette li{margin-bottom:.4em}
+.categorie{margin-top:34px}
+.texte li{margin-bottom:.6em}
+footer{border-top:1px solid var(--ligne);padding:20px;text-align:center;font-size:.85rem;color:var(--doux)}
+.avert{max-width:640px;margin:0 auto 10px}
+.famille{font-style:italic}
+@media(max-width:520px){.marque img{height:64px}nav a{margin-left:0;margin-right:14px}h1{font-size:1.5rem}}
