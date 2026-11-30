@@ -37,3 +37,4 @@ footer{border-top:1px solid var(--ligne);padding:20px;text-align:center;font-siz
 .carnet-barre[hidden]{display:none}
 .savoir{display:block;margin-top:6px;background:#FFF8EC;border-left:3px solid #E0A458;border-radius:6px;padding:6px 10px;font-size:.92rem}
 .bouton.petit{padding:8px 14px;font-size:.9rem;margin:4px 4px 0 0}.bouton.inactif{opacity:.5;cursor:default}.boutons{margin:8px 0 0}.encart.appli{background:#EEF7F1;border-color:#CFE6D8}.encart.appli ul{padding-left:18px}.encart.appli li{margin-bottom:.5em}
+nav.pied{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:12px 0;font-size:.95rem;font-weight:600}nav.pied a{color:var(--sauge-fonce)}
