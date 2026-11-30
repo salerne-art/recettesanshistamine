@@ -31,3 +31,4 @@ footer{border-top:1px solid var(--ligne);padding:20px;text-align:center;font-siz
 .avert{max-width:640px;margin:0 auto 10px}
 .famille{font-style:italic}
 @media(max-width:520px){.marque img{height:64px}nav a{margin-left:0;margin-right:14px}h1{font-size:1.5rem}}
+.tabwrap{overflow-x:auto;margin:8px 0 4px}.subs{border-collapse:collapse;width:100%;font-size:.9rem;background:var(--carte);border-radius:12px;overflow:hidden}.subs th{background:#E6F4EB;text-align:left;padding:8px;font-weight:600}.subs td{padding:8px;border-top:1px solid var(--ligne);vertical-align:top}@media(max-width:520px){.subs{font-size:.82rem}.subs th,.subs td{padding:6px}}
